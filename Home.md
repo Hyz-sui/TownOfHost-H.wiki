@@ -7,7 +7,7 @@ This mod is not affiliated with Among Us or Innersloth LLC, and the content cont
 ## このModについて
 
 <!-- markdownlint-disable MD033 -->
-<div style="text-align: center;">
+<div align="center">
 <img alt="GitHub all releases" src="https://img.shields.io/github/downloads/Hyz-sui/TownOfHost-H/total?style=for-the-badge&logo=github&logoColor=%23d35bff&labelColor=%23000&color=%23181818">
 <a href="https://github.com/Hyz-sui/TownOfHost-H/releases/latest">
 <img alt="GitHub tag (with filter)" src="https://img.shields.io/github/v/tag/Hyz-sui/TownOfHost-H?style=for-the-badge&logo=github&logoColor=%2366cdaa&label=latest&labelColor=%23000&color=%23181818">
